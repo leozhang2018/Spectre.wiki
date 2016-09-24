@@ -5,7 +5,9 @@
 **开启 IP 数据包的转发:**
 
 `sysctl -w net.ipv4.ip_forward=1` (临时)
+
 编辑 `/etc/sysctl.conf` 配置文件 
+
 `net.ipv4.ip_forward=1`
 
 **根据实际需求配置网络接口(`/etc/network/interfaces`)文件，例如：**
